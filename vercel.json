@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/internal/worker/drain",
+      "schedule": "0 0 * * *"
+    }
+  ]
+}

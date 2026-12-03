@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+build/
+
+# Environment & Local Credentials
+.env
+.env.local
+.env.*.local
+CREDENTIALS.md
+
+# Development Package & Prompts
+InvSync_Development_Package/
+ponytail.md
+**/prompts/
+QUALITY_CONTROL_REPORT.md
+Project_Overview_Readme.md
+
+# Testing & Coverage
+coverage/
+
+# Misc
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
